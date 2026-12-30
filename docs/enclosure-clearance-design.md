@@ -37,6 +37,6 @@ Lithium-polymer (LiPo) pouch cells use a soft aluminum-laminate film rather than
 
 ## Official YDL Battery References
 
-- [3.7V LiPo Battery PCM Protection Board Guide](https://ydlbattery.com/blogs/lipo-battery-technology/3-7v-lipo-battery-pcm-protection-board-guide)
-- [Custom 3.7V LiPo Battery Configurator & Engineering Quote](https://ydlbattery.com/pages/custom-3-7v-lipo-battery)
-- [Interactive 3D STEP Battery Generator](https://3d.ydlbattery.com/)
+- [3.7V LiPo Battery PCM Protection Board Guide](https://ydlbattery.com/blogs/lipo-battery-technology/3-7v-lipo-battery-pcm-protection-board-guide?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_enclosure_clearance)
+- [Custom 3.7V LiPo Battery Configurator & Engineering Quote](https://ydlbattery.com/pages/custom-3-7v-lipo-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_enclosure_clearance)
+- [Interactive 3D STEP Battery Generator](https://3d.ydlbattery.com/?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_enclosure_clearance)

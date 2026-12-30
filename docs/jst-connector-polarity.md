@@ -57,6 +57,6 @@ Always confirm whether your charger IC (such as BQ24295, BQ25895, nPM1300) expec
 
 ## Official YDL Battery References
 
-- [Understanding Lithium Battery Terminal Polarity](https://ydlbattery.com/pages/understanding-lithium-battery-terminal-polarity)
-- [JST PH 2.0 Small Battery Connector Guide](https://ydlbattery.com/blogs/knowledge-about-lipo-battery/ph2-0-small-battery-connector-guide)
-- [Battery Connector Reference Table](https://ydlbattery.com/pages/connector-in-one-table)
+- [Understanding Lithium Battery Terminal Polarity](https://ydlbattery.com/pages/understanding-lithium-battery-terminal-polarity?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_jst_polarity)
+- [JST PH 2.0 Small Battery Connector Guide](https://ydlbattery.com/blogs/knowledge-about-lipo-battery/ph2-0-small-battery-connector-guide?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_jst_polarity)
+- [Battery Connector Reference Table](https://ydlbattery.com/pages/connector-in-one-table?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_jst_polarity)

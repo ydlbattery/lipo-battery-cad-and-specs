@@ -3,12 +3,12 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![LiPo Cells](https://img.shields.io/badge/3.7V_LiPo_Catalog-529_Models-075e70.svg)](data/lipo-cells.csv)
 [![Certified Models](https://img.shields.io/badge/IEC_62133--2_%2F_UN38.3-37_Models-16a34a.svg)](docs/certified-models.md)
-[![3D STEP Generator](https://img.shields.io/badge/Interactive_3D_STEP-3d.ydlbattery.com-1e2d7d.svg)](https://3d.ydlbattery.com/)
+[![3D STEP Generator](https://img.shields.io/badge/Interactive_3D_STEP-3d.ydlbattery.com-1e2d7d.svg)](https://3d.ydlbattery.com/?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=readme_badge)
 
 Open-source **3D CAD (`.step`) models**, a **529-model 3.7V LiPo pouch cell specification dataset (`CSV` / `JSON`)**, a zero-dependency **Python enclosure sizing CLI**, and hardware design references for PCB and mechanical engineers.
 
 > **Need a custom size, wire length, or connector in STEP format right now?**
-> Use our free browser-based **[Interactive 3D LiPo Battery STEP Generator](https://3d.ydlbattery.com/)** to configure thickness, width, length, lead length, and JST connector type and download a 3D STEP file immediately.
+> Use our free browser-based **[Interactive 3D LiPo Battery STEP Generator](https://3d.ydlbattery.com/?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=readme_callout)** to configure thickness, width, length, lead length, and JST connector type and download a 3D STEP file immediately.
 
 ---
 
@@ -18,11 +18,11 @@ All `.step` files follow `ISO-10303-21` (Open CASCADE AP214) and are free to use
 
 | Model | Dimensions (T × W × L) | Rating | Configuration | Certifications | STEP File | Reference |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **503450** | `5.0 × 34 × 50 mm` | 3.7V / 1000mAh (3.70Wh) | JST PHR-2 (2.0 mm) | IEC 62133-2, EN 62133-2, UL 62133, UN38.3 | [`YDL_503450_5x34x50mm_jst-phr-2.step`](models/step/YDL_503450_5x34x50mm_jst-phr-2.step) | [Product Page](https://ydlbattery.com/products/3-7v-1000mah-503450-lithium-polymer-ion-battery) |
-| **102050** | `10.0 × 20 × 50 mm` | 3.7V / 1000mAh (3.70Wh) | JST PHR-2 (2.0 mm) | IEC 62133-2, UN38.3 | [`YDL_102050_10x20x50mm_jst-phr-2.step`](models/step/YDL_102050_10x20x50mm_jst-phr-2.step) | [Product Page](https://ydlbattery.com/products/3-7v-1000mah-102050-lithium-polymer-ion-battery) |
-| **602525** | `6.0 × 25 × 25 mm` | 3.7V / ~350–400mAh | JST PHR-2 (2.0 mm) | Custom build | [`YDL_602525_6x25x25mm_jst-phr-2.step`](models/step/YDL_602525_6x25x25mm_jst-phr-2.step) | [3D Generator](https://3d.ydlbattery.com/?model_name=602525) · [Custom Inquiry](https://ydlbattery.com/pages/custom-3-7v-lipo-battery) |
-| **523450** | `5.2 × 34 × 50 mm` | 3.7V / 1000mAh (3.70Wh) | Standard pouch cell | — | [`YDL_523450_5.2x34x50mm.step`](models/step/YDL_523450_5.2x34x50mm.step) | [Product Page](https://ydlbattery.com/products/ydl-3-7v-1000mah-523450-lithium-polymer-battery) |
-| **5758102** | `5.7 × 58 × 102 mm` | 3.7V / 5000mAh (18.5Wh) | 3-Wire + 10kΩ NTC (Bare Wire) | — | [`YDL_5758102_5.7x58x102mm_10k-ntc_bare-wire.step`](models/step/YDL_5758102_5.7x58x102mm_10k-ntc_bare-wire.step) | [Product Page](https://ydlbattery.com/products/3-7v-5000mah-5758102-lithium-polymer-ion-battery) |
+| **503450** | `5.0 × 34 × 50 mm` | 3.7V / 1000mAh (3.70Wh) | JST PHR-2 (2.0 mm) | IEC 62133-2, EN 62133-2, UL 62133, UN38.3 | [`YDL_503450_5x34x50mm_jst-phr-2.step`](models/step/YDL_503450_5x34x50mm_jst-phr-2.step) | [Product Page](https://ydlbattery.com/products/3-7v-1000mah-503450-lithium-polymer-ion-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=step_503450) |
+| **102050** | `10.0 × 20 × 50 mm` | 3.7V / 1000mAh (3.70Wh) | JST PHR-2 (2.0 mm) | IEC 62133-2, UN38.3 | [`YDL_102050_10x20x50mm_jst-phr-2.step`](models/step/YDL_102050_10x20x50mm_jst-phr-2.step) | [Product Page](https://ydlbattery.com/products/3-7v-1000mah-102050-lithium-polymer-ion-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=step_102050) |
+| **602525** | `6.0 × 25 × 25 mm` | 3.7V / ~350–400mAh | JST PHR-2 (2.0 mm) | Custom build | [`YDL_602525_6x25x25mm_jst-phr-2.step`](models/step/YDL_602525_6x25x25mm_jst-phr-2.step) | [3D Generator](https://3d.ydlbattery.com/?model_name=602525&utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=step_602525) · [Custom Inquiry](https://ydlbattery.com/pages/custom-3-7v-lipo-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=step_602525) |
+| **523450** | `5.2 × 34 × 50 mm` | 3.7V / 1000mAh (3.70Wh) | Standard pouch cell | — | [`YDL_523450_5.2x34x50mm.step`](models/step/YDL_523450_5.2x34x50mm.step) | [Product Page](https://ydlbattery.com/products/ydl-3-7v-1000mah-523450-lithium-polymer-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=step_523450) |
+| **5758102** | `5.7 × 58 × 102 mm` | 3.7V / 5000mAh (18.5Wh) | 3-Wire + 10kΩ NTC (Bare Wire) | — | [`YDL_5758102_5.7x58x102mm_10k-ntc_bare-wire.step`](models/step/YDL_5758102_5.7x58x102mm_10k-ntc_bare-wire.step) | [Product Page](https://ydlbattery.com/products/3-7v-5000mah-5758102-lithium-polymer-ion-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=step_5758102) |
 
 ---
 
@@ -84,10 +84,10 @@ python3 scripts/find_battery.py --max-t 3.5 --min-mah 150 --sort thickness
 
 ## Custom Batteries & Official Resources
 
-- **Official Website:** [ydlbattery.com](https://ydlbattery.com/)
-- **Interactive 3D STEP Generator:** [3d.ydlbattery.com](https://3d.ydlbattery.com/)
-- **Custom 3.7V LiPo Battery Configurator & RFQ:** [ydlbattery.com/pages/custom-3-7v-lipo-battery](https://ydlbattery.com/pages/custom-3-7v-lipo-battery)
-- **Technical Guides Hub:** [ydlbattery.com/pages/technical-guides](https://ydlbattery.com/pages/technical-guides)
+- **Official Website:** [ydlbattery.com](https://ydlbattery.com/?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=readme_resources)
+- **Interactive 3D STEP Generator:** [3d.ydlbattery.com](https://3d.ydlbattery.com/?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=readme_resources)
+- **Custom 3.7V LiPo Battery Configurator & RFQ:** [ydlbattery.com/pages/custom-3-7v-lipo-battery](https://ydlbattery.com/pages/custom-3-7v-lipo-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=readme_resources)
+- **Technical Guides Hub:** [ydlbattery.com/pages/technical-guides](https://ydlbattery.com/pages/technical-guides?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=readme_resources)
 
 ## License
 

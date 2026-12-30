@@ -2,7 +2,7 @@
 
 This index lists **37 YDL Battery models** (30 single-cell 3.7V LiPo pouch models and 7 cylindrical/pack assemblies) with ready-to-supply safety and transport compliance documentation.
 
-- **Full Web Index & PDF Request:** [Certified LiPo Battery Models Index](https://ydlbattery.com/blogs/lipo-battery-technology/certified-lipo-battery-models-iec-62133-un38-3-msds-index)
+- **Full Web Index & PDF Request:** [Certified LiPo Battery Models Index](https://ydlbattery.com/blogs/lipo-battery-technology/certified-lipo-battery-models-iec-62133-un38-3-msds-index?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_certified_models)
 - **Machine-Readable CSV:** [`data/certified-models.csv`](../data/certified-models.csv)
 
 > **Compliance Note:** Models above **20 Wh** (`7565121` at 29.6 Wh and `1160100` at 37 Wh) exceed the small-cell exception threshold and require **Class 9 Dangerous Goods (DG)** transport handling. Models noted with `Incl. 1.25mm connector variant` maintain separate UN38.3 / MSDS documentation for both standard and 1.25 mm pitch connector builds.
@@ -67,4 +67,4 @@ When requesting stamped IEC 62133-2, UL 62133, UN38.3, or MSDS/SDS documents for
 2. **Destination country** and shipping method (air / sea)
 3. **Required connector & wire length**
 
-Submit via [YDL Battery Contact / RFQ](https://ydlbattery.com/pages/contact-us) or [Custom 3.7V LiPo Configurator](https://ydlbattery.com/pages/custom-3-7v-lipo-battery).
+Submit via [YDL Battery Contact / RFQ](https://ydlbattery.com/pages/contact-us?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_certified_models) or [Custom 3.7V LiPo Configurator](https://ydlbattery.com/pages/custom-3-7v-lipo-battery?utm_source=github&utm_medium=3d&utm_campaign=lipo-battery-cad-and-specs&utm_content=doc_certified_models).
